@@ -1,3 +1,6 @@
+pages\OnboardingUser.class
+baseSetup\WebBaseClass.class
 elementsList\AllPageElemets.class
 baseSetup\BaseClass.class
-pages\OnboardingUser.class
+elementsList\WebPageElements.class
+pages\WebLoginPage.class

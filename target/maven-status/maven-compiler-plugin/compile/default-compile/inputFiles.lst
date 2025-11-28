@@ -1,3 +1,6 @@
-D:\Java Automantion Projects\Appium\src\main\java\baseSetup\BaseClass.java
-D:\Java Automantion Projects\Appium\src\main\java\elementsList\AllPageElemets.java
-D:\Java Automantion Projects\Appium\src\main\java\pages\OnboardingUser.java
+E:\automaation Proj\Appium\src\main\java\baseSetup\BaseClass.java
+E:\automaation Proj\Appium\src\main\java\baseSetup\WebBaseClass.java
+E:\automaation Proj\Appium\src\main\java\elementsList\AllPageElemets.java
+E:\automaation Proj\Appium\src\main\java\elementsList\WebPageElements.java
+E:\automaation Proj\Appium\src\main\java\pages\OnboardingUser.java
+E:\automaation Proj\Appium\src\main\java\pages\WebLoginPage.java

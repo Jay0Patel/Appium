@@ -11,6 +11,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import elementsList.AllPageElemets;
 import io.appium.java_client.AppiumDriver;
 import io.appium.java_client.pagefactory.AppiumFieldDecorator;
+import io.qameta.allure.Step;
 
 public class OnboardingUser extends AllPageElemets {
 
@@ -25,6 +26,7 @@ public class OnboardingUser extends AllPageElemets {
 
 	}
 
+	@Step("Navigate through landing page")
 	public void LandingPage() {
 
 		// Code to onboard a user
@@ -37,6 +39,7 @@ public class OnboardingUser extends AllPageElemets {
 		FirstNextBtn.click();
 	}
 
+	@Step("Verify and interact with login page")
 	public void LoginPage() {
 		wait.until(ExpectedConditions.elementToBeClickable(LoginBtn));
 		assertTrue(LoginBtn.isDisplayed(), "Login button should be displayed.");
